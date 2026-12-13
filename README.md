@@ -17,14 +17,11 @@ SeeMyPrint shows you what websites can learn about your browser. It runs more th
 
 - **Whether websites recognise you.** You get a visitor ID and see if your browser was recognised by a saved ID or by its fingerprint alone, for example after you clear cookies or open a private window.
 - **A privacy score and warning signs.** These include bot, tampering, anti-detect browser, VPN or proxy, a timezone that doesn't match your IP, a WebRTC leak, headers that don't match JavaScript, a private window, a virtual machine, and linked profiles.
+- **A suspect score.** One score for how suspicious your browser looks to anti-fraud and bot checks, and what raises it.
 - **Every fingerprint in plain words.** User agent, Client Hints, screen, GPU, canvas, WebGL, WebGPU, audio, fonts, voices, languages, timezone, storage and more. Each one is marked hidden, common, exposed or leaking, with advice on how to hide it.
 - **What the server sees.** Request headers, the TLS handshake fingerprint, and your IP network and location.
 - **Browser profiles seen from your IP address**, and which values link them.
 - **An optional extension check.** It shows what a browser extension can read about your PC, such as the CPU model, exact RAM, monitors and fonts. You can add the extension from the [check page](https://seemyprint.com/#ext-card).
-
-### Coming soon
-
-- **Suspect score.** One score for how suspicious your browser looks to anti-fraud and bot checks, and what raises it.
 
 ## Questions it answers
 
