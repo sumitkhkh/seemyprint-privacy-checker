@@ -21,7 +21,7 @@ SeeMyPrint shows you what websites can learn about your browser. It runs more th
 - **Every fingerprint in plain words.** User agent, Client Hints, screen, GPU, canvas, WebGL, WebGPU, audio, fonts, voices, languages, timezone, storage and more. Each one is marked hidden, common, exposed or leaking, with advice on how to hide it.
 - **What the server sees.** Request headers, the TLS handshake fingerprint, and your IP network and location.
 - **Browser profiles seen from your IP address**, and which values link them.
-- **An optional extension check.** It shows what a browser extension can read about your PC, such as the CPU model, exact RAM, monitors and fonts. You can add the extension from the [check page](https://seemyprint.com/#ext-card).
+- **An optional extension check.** It shows what a browser extension can read about your PC, such as the CPU model, exact RAM, monitors and fonts. Add the extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/seemyprint-privacy-checke/diehgmhccfopmgoihlkdeehacmmejfpe).
 
 ## Questions it answers
 
@@ -39,6 +39,7 @@ SeeMyPrint shows you what websites can learn about your browser. It runs more th
 ## Links
 
 - Free privacy check: <https://seemyprint.com/>
+- Chrome extension: <https://chromewebstore.google.com/detail/seemyprint-privacy-checke/diehgmhccfopmgoihlkdeehacmmejfpe>
 - All guides: <https://seemyprint.com/blog>
 - Privacy notice: <https://seemyprint.com/privacy>
 
