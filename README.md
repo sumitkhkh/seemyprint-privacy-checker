@@ -17,7 +17,7 @@ SeeMyPrint shows you what websites can learn about your browser. It runs more th
 
 - **Whether websites recognise you.** You get a visitor ID and see if your browser was recognised by a saved ID or by its fingerprint alone, for example after you clear cookies or open a private window.
 - **A privacy score and warning signs.** These include bot, tampering, anti-detect browser, VPN or proxy, a timezone that doesn't match your IP, a WebRTC leak, headers that don't match JavaScript, a private window, a virtual machine, and linked profiles.
-- **A suspect score.** One score for how suspicious your browser looks to anti-fraud and bot checks, and what raises it.
+- **A fraud score.** One score from 0 to 100 for how suspicious your browser looks to anti-fraud and bot checks, with every signal behind it and the points it adds.
 - **Every fingerprint in plain words.** User agent, Client Hints, screen, GPU, canvas, WebGL, WebGPU, audio, fonts, voices, languages, timezone, storage and more. Each one is marked hidden, common, exposed or leaking, with advice on how to hide it.
 - **What the server sees.** Request headers, the TLS handshake fingerprint, and your IP network and location.
 - **Browser profiles seen from your IP address**, and which values link them.
@@ -31,6 +31,7 @@ SeeMyPrint shows you what websites can learn about your browser. It runs more th
 | Does incognito mode hide me? | [What private mode hides and what it doesn't](https://seemyprint.com/blog/does-incognito-mode-hide-you) |
 | Is my VPN leaking my real IP? | [WebRTC leak test](https://seemyprint.com/blog/webrtc-leak-test) |
 | Can websites tell I use a VPN or proxy? | [The signals they check](https://seemyprint.com/blog/can-websites-detect-vpn) |
+| What is a good fraud score? | [What 75, 90 or 99 out of 100 means](https://seemyprint.com/blog/what-is-a-good-fraud-score) |
 | Can sites recognise me after I clear cookies? | [Canvas fingerprinting](https://seemyprint.com/blog/canvas-fingerprinting) |
 | Do separate browser profiles still look linked? | [What still links them](https://seemyprint.com/blog/multiple-browser-profiles-linked) |
 | What can my browser extensions see? | [More than websites can](https://seemyprint.com/blog/what-browser-extensions-can-see) |
